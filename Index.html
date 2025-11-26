@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas: HTML, DB e Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>🌐 HTML, Banco de Dados e Mobile em Sistemas Reais</h1>
+            <p class="subtitle">A aplicação destes conceitos</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="introducao" class="card">
+            <h2>✨ Introdução:</h2>
+            <p>Os sistemas digitais que utilizamos diariamente, de aplicativos bancários a serviços de streaming, dependem de uma integração  entre três pilares tecnológicos: o HTML que seria o frontend, o Banco de Dados que seria o backend e o App Mobile (ou Web). Aqui irei procurar mostrar a pesquisa em sistemas de streamings, como Netflix, Prime Video, HBO MAX, entre outros.</p>
+        </section>
+
+        <section id="html-web" class="card">
+            <h2>1. HTML e a Página (Front-end)</h2>
+            <h3>A Estrutura da Web</h3>
+            <p>O HTML (HyperText Markup Language) é a base de qualquer página web. Ele define a estrutura, suas paletas de cores, tamanho dos botões, tudo que envolve "beleza" e que seja estrutural. Osignificado (semântica) do conteúdo no contexto de um sistema completo, o HTML atua como a parte do que você verá de primeira no site e oque irá mostrar para os usuários que acessam a aplicação via navegador.</p>
+            <ul>
+                <li><strong>Função Principal:</strong> Estruturar elementos como títulos, parágrafos, imagens e formulários.</li>
+                <li><strong>Front-end Completo:</strong> O HTML é renderizado pelo navegador, que aplica o estilo definido no CSS e adiciona a manipulação de funções e dados no JavaScript.</li>
+                <li><strong>No Mobile:</strong> Embora apps nativos usem interfaces específicas, muitos componentes (como telas de ajuda ou algumas páginas de login) utilizam o conceito de "Web View", onde o HTML é renderizado dentro do aplicativo.</li>
+            </ul>
+        </section>
+
+        <section id="banco-de-dados" class="card dark-bg">
+            <h2>2. 💾 Banco de Dados: A Persistência de Dados</h2>
+            <h3>Por Que Armazenar?</h3>
+            <p>O Banco de Dados é o sistema responsável por armazenar, organizar e gerenciar as informações de forma persistente. Sem ele, todos os dados de usuários, playlists, músicas, filmes e etc seriam deletados do histórico ao fechar a aplicação.</p>
+            <ul>
+                <li><strong>Tipos Comuns:</strong>
+                    <ul>
+                        <li>SQL (Relacionais): Usados para dados estruturados e que exigem alta integridade (Ex: Cadastro de usuários, informações financeiras).</li>
+                        <li>NoSQL (Não-Relacionais): Mais flexíveis e escaláveis, ideais para grandes volumes de dados que mudam rapidamente (Ex: Catálogo de músicas/filmes, logs de acesso).</li>
+                    </ul>
+                </li>
+                <li><strong>Importância:</strong> É a parte do armazenamento geral do site, com suas criações dentro do website, como até mesmo playlist novas, lista de desejos entre outros, se tornando importante para nunca perder oque já foi feito anteriormente.</li>
+            </ul>
+        </section>
+
+        <section id="mobile" class="card">
+            <h2>3. 📱 Aplicativos Mobile e Comunicação com Servidores</h2>
+            <h3>Acesso Dinâmico à Informação</h3>
+            <p>Aplicativos mobile (iOS e Android) fornecem a interface de usuário (UI) nos dispositivos. Para acessar dados dinâmicos (que mudam), eles precisam se comunicar com o servidor (Back-end) onde o Banco de Dados aparece.</p>
+            <ul>
+                <li><strong>Comunicação Via API:</strong> O aplicativo jamais acessa o Banco de Dados diretamente. Ele envia as ideias ou "modificações" a uma API (Application Programming Interface) do próprio servidor.</li>
+                <li><strong>O Processo:</strong> O app envia uma Requisição HTTP (ex: questões para buscar dados) para uma parte final do servidor.</li>
+                <li><strong>Formato de Dados:</strong> O servidor processa, consulta o Banco de Dados, e retorna os dados formatados, geralmente em JSON (JavaScript Object Notation) ou "Jason". O aplicativo então lê o JSON e atualiza sua interface de usuário.</li>
+            </ul>
+        </section>
+
+        <section id="integracao"

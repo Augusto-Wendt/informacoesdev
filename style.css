@@ -1,0 +1,166 @@
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --dark-bg: #212529;
+    --light-text: #f8f9fa;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--light-text);
+    color: var(--dark-bg);
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+
+.hero {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    padding: 60px 0;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+
+.card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.card h2 {
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+.card h3 {
+    color: var(--secondary-color);
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+
+.dark-bg {
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+}
+
+.dark-bg h2 {
+    color: #92e0ff; 
+    border-bottom-color: #92e0ff;
+}
+
+.dark-bg h3 {
+    color: #ced4da;
+}
+
+.dark-bg ul, .dark-bg ol {
+    border-left: 3px solid #6c757d;
+    padding-left: 15px;
+}
+
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+.highlight-text {
+    background-color: rgba(255, 255, 0, 0.2);
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.example-step {
+    border: 1px dashed var(--secondary-color);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+
+.footer {
+    background-color: var(--secondary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.8em;
+    }
+
+    .subtitle {
+        font-size: 1em;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card h2 {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+    }
+
+    .card h3 {
+        font-size: 1.1em;
+    }
+
+    .container {
+        width: 95%; 
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 40px 0;
+    }
+
+    p, li {
+        font-size: 0.95em;
+    }
+}
